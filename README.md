@@ -4,8 +4,6 @@ A colorful, single-player 3D obstacle course game developed using **Unity 6, C#,
 
 Inspired by Fall Guys, players must navigate challenging obstacles, jump between platforms, avoid moving hazards, and reach the finish line as quickly as possible.
 
-This project was developed for **VGP233 — Programming for Game Engines, Assignment 3: Fall Guys with a Twist!**
-
 ---
 
 ## 🎯 Game Overview

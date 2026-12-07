@@ -1,33 +1,31 @@
-# 🎮 Sky Rush — Fall Guys with a Twist!
+# 🎮 fallguystwists
 
-A colorful, single-player 3D obstacle course game developed in **Unity 6** using **C# and ProBuilder**.
+A colorful, single-player 3D obstacle course game developed using **Unity 6, C#, and ProBuilder**.
 
-Inspired by Fall Guys, Sky Rush challenges players to navigate floating platforms, avoid moving obstacles, overcome dangerous challenges, and reach the finish line as quickly as possible!
+Inspired by Fall Guys, players must navigate challenging obstacles, jump between platforms, avoid moving hazards, and reach the finish line as quickly as possible.
 
-This project was created for **VGP233 — Programming for Game Engines, Assignment 3**.
+This project was developed for **VGP233 — Programming for Game Engines, Assignment 3: Fall Guys with a Twist!**
 
 ---
 
 ## 🎯 Game Overview
 
-In Sky Rush, players control a 3D character and must complete an obstacle course filled with challenging jumps, rotating hammers, moving platforms, and hazards.
+In **fallguystwists**, players control an animated 3D character through a colorful obstacle course featuring rotating hammers, floating platforms, moving obstacles, and checkpoints.
 
-Players must carefully time their movements, activate checkpoints, and reach the finish line to record their final completion time.
-
-**The objective is simple: Reach the finish line as fast as possible!**
+The objective is to complete the course in the shortest possible time without falling off the platforms.
 
 ## ✨ Features
 
-- **Third-Person Character Controller** — Smooth movement with keyboard controls and a mouse-controlled camera.
-- **Animated Character** — A 3D character with Idle, Running, and Jumping animations.
-- **Obstacle Course** — Colorful platforms and challenging jumps created with Unity ProBuilder.
-- **Rotating Obstacles** — Spinning hammers that can knock the player off platforms.
-- **Moving Platforms** — Platforms that move horizontally and transport the player.
-- **Knockback System** — Obstacles push the player away when hit.
+- **Third-Person Controls** — Character movement using WASD and a mouse-controlled camera.
+- **Animated Character** — Idle, running, and jumping animations.
+- **Obstacle Course** — Multiple challenging stages created with Unity ProBuilder.
+- **Rotating Hammers** — Spinning obstacles that can knock players off platforms.
+- **Moving Platforms** — Horizontally moving platforms that players can ride.
+- **Knockback System** — Obstacles push the player when hit.
 - **Checkpoint System** — Automatically saves progress and respawns the player after falling.
-- **Race Timer** — Tracks the player's completion time.
-- **Victory Screen** — Displays the final time after reaching the finish line.
-- **Restart System** — Allows players to restart and improve their time.
+- **Game Timer** — Tracks the player's total completion time.
+- **Victory Screen** — Displays the final completion time.
+- **Restart System** — Allows players to restart the course.
 - **1920 × 1080 Resolution** — Designed for Full HD gameplay.
 
 ## 🎮 Controls
@@ -40,27 +38,21 @@ Players must carefully time their movements, activate checkpoints, and reach the
 | D | Move Right |
 | Space | Jump |
 | Mouse | Rotate Camera |
-| Escape | Unlock Mouse Cursor |
+| Esc | Unlock Mouse Cursor |
 
 ## 🏁 Level Design
 
-The obstacle course consists of four main stages.
-
 ### Stage 1 — Jumping Platforms
-
-Jump between floating platforms while avoiding falling into the void.
+Jump across floating platforms while avoiding falling.
 
 ### Stage 2 — Spinning Hammer Arena
-
-Navigate an arena filled with rotating hammers that can knock the player off the course.
+Navigate through rotating obstacles that can push the player off the platform.
 
 ### Stage 3 — Moving Platforms
-
-Time your jumps and ride moving platforms to cross large gaps.
+Time your movement and ride platforms across large gaps.
 
 ### Stage 4 — Final Gauntlet
-
-Avoid moving obstacles, cross the final bridge, and reach the finish line!
+Avoid moving obstacles, cross the final bridge, and reach the finish line.
 
 ## 🛠️ Technologies Used
 
@@ -68,74 +60,74 @@ Avoid moving obstacles, cross the final bridge, and reach the finish line!
 |---|---|
 | Unity 6 | Game Engine |
 | C# | Gameplay Programming |
-| ProBuilder | 3D Level Design |
-| Unity Character Controller | Player Movement and Collision |
+| ProBuilder | Level Design |
+| Character Controller | Player Movement |
 | Unity Animator | Character Animations |
-| TextMeshPro | Timer and User Interface |
-| Universal Render Pipeline (URP) | Graphics and Lighting |
+| TextMeshPro | UI and Timer |
+| Universal Render Pipeline | Graphics |
 | Git & GitHub | Version Control |
 
-## 📥 How to Play
+## 📥 Installation & How to Play
 
 ### Option 1 — Play the Windows Build
 
-1. Download the playable Windows build from the repository's **Releases** section or the included Build folder.
-2. Extract the downloaded ZIP if necessary.
-3. Open the extracted game folder.
-4. Double-click the game's `.exe` file.
-5. Start playing!
+1. Download the Windows build from the repository's Releases section or Build folder.
+2. Extract the downloaded files.
+3. Open the extracted folder.
+4. Run the game's `.exe` file.
+5. Enjoy the game!
 
-**Note:** Keep the executable and its accompanying Unity data files in the same folder.
+**Note:** Keep the `.exe` file and all accompanying game data files together.
 
 ### Option 2 — Run in Unity
 
-1. Clone or download this repository.
+1. Clone this repository.
 2. Open Unity Hub.
-3. Click **Add Project from Disk**.
-4. Select the downloaded Unity project folder.
-5. Open the project using Unity 6.
-6. Open `Assets/Scenes/ObstacleCourse.unity`.
-7. Press **Play** in the Unity Editor.
+3. Select **Add Project from Disk**.
+4. Choose the project folder.
+5. Open the project in Unity 6.
+6. Navigate to `Assets/Scenes/ObstacleCourse.unity`.
+7. Press Play.
 
 ## 📂 Project Structure
 
-- **Assets/Animations/** — Animator Controller and animation assets.
-- **Assets/ImportedAssets/** — Imported 3D characters and environmental assets.
-- **Assets/Scenes/** — Main gameplay scene.
-- **Assets/Scripts/Player/** — Player movement, camera and animation scripts.
-- **Assets/Scripts/Obstacles/** — Obstacle movement and knockback scripts.
-- **Assets/Scripts/Game/** — Checkpoints, timer, game manager and finish logic.
-- **Assets/Materials/** — Materials used in the game.
-- **Packages/** — Unity package dependencies.
-- **ProjectSettings/** — Unity project configuration.
+```text
+Assets/
+├── Animations/
+├── ImportedAssets/
+├── Materials/
+├── Prefabs/
+├── Scenes/
+│   └── ObstacleCourse.unity
+├── Scripts/
+│   ├── Player/
+│   ├── Game/
+│   └── Obstacles/
+└── UI/
 
-## 🏆 Gameplay Objective
+Packages/
+ProjectSettings/
+```
 
-Complete all four stages and reach the finish line in the shortest possible time.
+## 🏆 Game Objective
 
-If you fall off the course, you'll respawn at your latest activated checkpoint. The timer continues running, so every mistake counts!
+Complete the obstacle course in the shortest possible time.
 
-Challenge yourself to improve your completion time.
+Falling off the platform returns the player to the most recently activated checkpoint.
 
-## 🎨 Assets and Credits
+The timer continues running throughout the game and stops when the player reaches the finish line.
 
-- **Game Engine:** Unity Technologies — Unity 6
-- **Character and Environment Assets:** KayKit by Kay Lousberg
+Try to improve your completion time with each attempt!
+
+## 🎨 Assets & Credits
+
+- **Game Engine:** Unity 6
+- **3D Characters & Environment:** KayKit by Kay Lousberg
 - **Level Design:** Unity ProBuilder
 - **Programming:** C#
-- **Game Concept:** Fall Guys-inspired obstacle course
 
-Third-party assets belong to their respective creators and are used under their applicable licenses.
-
-## 📚 Academic Project
-
-**Course:** VGP233 — Programming for Game Engines  
-**Assignment:** Assignment 3 — Fall Guys with a Twist!  
-**Game Engine:** Unity 6  
-**Genre:** 3D Platformer / Obstacle Course  
-**Platform:** Windows PC  
-**Game Mode:** Single Player
+Third-party assets remain the property of their respective creators.
 
 ---
 
-⭐ **Thanks for checking out Sky Rush! Have fun and try to beat your best time!**
+⭐ **Thanks for checking out fallguystwists! Have fun!**
